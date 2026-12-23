@@ -11,6 +11,18 @@
 		"jsr": "https://jsr.io/@ltgc/kd-tree/doc"
 	}
 }, {
+	"name": "Fly Leaf",
+	"link": "./fly-leaf/",
+	"licence": "LGPL v3.0+",
+	"desc": "Deno APIs without Deno requirements.",
+	"sources": {
+		"codeberg": "https://codeberg.org/ltgc/fly-leaf",
+		"github": "https://github.com/ltgcgo/fly-leaf"
+	},
+	"docs": {
+		"jsr": "https://jsr.io/@ltgc/fly-leaf/doc"
+	}
+}, {
 	"name": "Octavia (Canary)",
 	"link": "./octavia/",
 	"licence": "LGPL v3.0",
